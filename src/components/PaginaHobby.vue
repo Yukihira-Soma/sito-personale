@@ -20,7 +20,7 @@ defineProps({
 <style scoped>
 .pagina-hobby {
   padding: 48px 0;
-  max-width: 760px;
+  /* Tutta la larghezza del sito (1000px), per avere spazio per immagini e testo affiancati */
 }
 
 .indietro {
