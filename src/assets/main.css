@@ -1,0 +1,84 @@
+/* =========================================================
+   COLORI E FONT: cambia questi valori per cambiare tutto il sito
+   ========================================================= */
+:root {
+  --sfondo: #f1e9df;
+  --sfondo-card: #f8f3ed;
+  --testo: #2f2a25;
+  --testo-secondario: #6b6259;
+  --accento: #8a6f4e;
+  --bordo: #ddd2c4;
+
+  --font-titoli: 'Gilda Display', Georgia, serif;
+  --font-testo: 'Montserrat', system-ui, sans-serif;
+}
+
+/* Tema scuro automatico se il sistema dell'utente è in modalità scura */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --sfondo: #1f1c19;
+    --sfondo-card: #2a2622;
+    --testo: #f1e9df;
+    --testo-secondario: #b5aa9d;
+    --accento: #c9a97f;
+    --bordo: #3d3732;
+  }
+}
+
+/* ========================================================= */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--sfondo);
+  color: var(--testo);
+  font-family: var(--font-testo);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-titoli);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+a {
+  color: var(--accento);
+}
+
+/* Larghezza massima del contenuto, centrato */
+.contenitore {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* Pulsanti riutilizzabili: class="pulsante" o class="pulsante secondario" */
+.pulsante {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 999px;
+  background: var(--testo);
+  color: var(--sfondo);
+  text-decoration: none;
+  font-weight: 500;
+  transition: opacity 0.2s;
+}
+
+.pulsante:hover {
+  opacity: 0.85;
+}
+
+.pulsante.secondario {
+  background: transparent;
+  color: var(--testo);
+  border: 1px solid var(--testo);
+}
