@@ -1,11 +1,16 @@
 <script setup>
 // Carosello di immagini riutilizzabile.
 // Uso:  <Carosello :immagini="[{ src: '/immagini/a.jpg', alt: 'Descrizione' }, ...]" />
+// Per immagini verticali o di forme diverse:  <Carosello :immagini="..." formato="4 / 3" intera />
 import { ref } from 'vue'
 
 const props = defineProps({
   // Ogni immagine è un oggetto { src, alt }
   immagini: { type: Array, required: true },
+  // Proporzione della finestra, es. '16 / 9', '4 / 3', '1 / 1'
+  formato: { type: String, default: '16 / 9' },
+  // true = mostra l'immagine intera (con bordi vuoti) invece di tagliarla per riempire
+  intera: { type: Boolean, default: false },
 })
 
 // Posizione dell'immagine mostrata (0 = la prima)
@@ -24,7 +29,7 @@ function indietro() {
 
 <template>
   <div class="carosello">
-    <div class="finestra">
+    <div class="finestra" :class="{ intera }" :style="{ aspectRatio: formato }">
       <!-- Tutte le immagini stanno in fila; la striscia scorre a sinistra di 100% per ogni immagine -->
       <div class="striscia" :style="{ transform: `translateX(-${indice * 100}%)` }">
         <img
@@ -66,7 +71,7 @@ function indietro() {
   overflow: hidden; /* nasconde le immagini fuori dalla finestra */
   border-radius: 12px;
   border: 1px solid var(--bordo);
-  aspect-ratio: 16 / 9; /* proporzione fissa: cambiala se le tue immagini sono diverse */
+  /* la proporzione arriva dalla prop "formato" */
   background: var(--sfondo-card);
 }
 
@@ -80,7 +85,12 @@ function indietro() {
   flex: 0 0 100%;
   width: 100%;
   height: 100%;
-  object-fit: cover; /* riempie la finestra tagliando i bordi; usa "contain" per vederla intera */
+  object-fit: cover; /* riempie la finestra tagliando i bordi */
+}
+
+/* Con la prop "intera": l'immagine si vede tutta, lo spazio avanzato resta colorato */
+.finestra.intera .striscia img {
+  object-fit: contain;
 }
 
 .freccia {
