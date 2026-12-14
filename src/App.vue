@@ -7,6 +7,7 @@ import { RouterLink, RouterView } from 'vue-router'
 const menu = [
   { testo: 'Home', link: '/' },
   { testo: 'About Me', link: '/aboutme' },
+  { testo: 'Progetti', link: '/progetti' },
 ]
 
 // Menu aperto/chiuso su telefono

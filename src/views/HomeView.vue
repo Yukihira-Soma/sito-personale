@@ -1,33 +1,40 @@
 <script setup>
-import { RouterLink } from 'vue-router'
+import ReteBolle from '../components/ReteBolle.vue'
 </script>
 
 <template>
-  <section class="hero">
-    <p class="sopratitolo">Ciao, sono</p>
-    <h1>Alessandro</h1>
-    <!--<p class="sottotitolo">Junior Software Developer</p>-->
+  <!-- PC: testo a sinistra e bolle a destra. Telefono: le bolle vanno sotto il testo -->
+  <div class="home">
+    <section class="hero">
+      <p class="sopratitolo">Ciao, sono</p>
+      <h1>Alessandro</h1>
+      <!--<p class="sottotitolo">Junior Software Developer</p>-->
 
-    <p class="intro">
-      Diplomato in Informatica e Telecomunicazion. Fan di videogiochi e anime: questo è il mio sito web.
-    </p>
+      <p class="intro">
+        Diplomato in Informatica e Telecomunicazioni. Fan di videogiochi e anime: questo è il mio sito web.
+      </p>
+    </section>
 
-    <div class="pulsanti">
-      <RouterLink to="/aboutme" class="pulsante">Scopri di più su di me</RouterLink>
-      <a href="https://github.com/Yukihira-Soma" target="_blank" rel="noopener" class="pulsante secondario">
-        GitHub
-      </a>
-    </div>
-  </section>
+    <!-- Menù a bolle: si modifica in src/components/ReteBolle.vue -->
+    <ReteBolle />
+  </div>
 </template>
 
 <style scoped>
-.hero {
-  min-height: calc(100vh - 64px - 160px);
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  padding: 64px 0;
+.home {
+  display: grid;
+  grid-template-columns: 2fr 3fr; /* testo 2 parti, bolle 3 parti */
+  gap: 32px;
+  align-items: center;
+  min-height: calc(100vh - 64px - 90px); /* altezza schermo meno header e footer */
+  padding: 32px 0;
+}
+
+@media (max-width: 760px) {
+  .home {
+    grid-template-columns: 1fr;
+    min-height: 0;
+  }
 }
 
 .sopratitolo {
@@ -52,10 +59,4 @@ h1 {
   font-size: 1.1rem;
 }
 
-.pulsanti {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin-top: 32px;
-}
 </style>

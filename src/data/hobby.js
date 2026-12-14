@@ -8,6 +8,7 @@
 // id        -> parte finale dell'indirizzo: /hobby/videogiochi (minuscolo, senza spazi)
 // titolo    -> il nome mostrato sulla card e in cima alla pagina
 // anteprima -> una frase breve mostrata sulla card
+// etichetta -> (facoltativa) testo corto per la bolla in Home; se manca si usa il titolo
 // pagina    -> il file .vue della pagina (caricato solo quando qualcuno la apre)
 
 export const hobby = [
@@ -20,6 +21,7 @@ export const hobby = [
   {
     id: 'giappone',
     titolo: 'Cultura giapponese',
+    etichetta: 'Anime',
     anteprima: 'Anime, manga e il sogno di un viaggio.',
     pagina: () => import('../views/hobby/GiapponeView.vue'),
   },

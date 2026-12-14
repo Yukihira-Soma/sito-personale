@@ -8,6 +8,7 @@ import { hobby } from '../data/hobby.js'
 const routes = [
   { path: '/', name: 'home', component: HomeView },
   { path: '/aboutme', name: 'aboutme', component: () => import('../views/AboutView.vue') },
+  { path: '/progetti', name: 'progetti', component: () => import('../views/ProgettiView.vue') },
 
   // Una pagina per ogni hobby, creata in automatico da src/data/hobby.js
   ...hobby.map(h => ({ path: `/hobby/${h.id}`, name: `hobby-${h.id}`, component: h.pagina })),
