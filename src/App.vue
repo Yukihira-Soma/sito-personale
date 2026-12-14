@@ -16,7 +16,7 @@ const menuAperto = ref(false)
 <template>
   <header class="header">
     <div class="contenitore header-riga">
-      <RouterLink to="/" class="logo" @click="menuAperto = false">Alessandro Starokon</RouterLink>
+      <RouterLink to="/" class="logo" @click="menuAperto = false">MintyIceCream</RouterLink>
 
       <button
         class="hamburger"
@@ -46,7 +46,7 @@ const menuAperto = ref(false)
 
   <footer class="footer">
     <div class="contenitore">
-      © {{ new Date().getFullYear() }} Alessandro Starokon · Fatto con Vue 3
+      © {{ new Date().getFullYear() }} MintyIceCream · Fatto con Vue 3
     </div>
   </footer>
 </template>

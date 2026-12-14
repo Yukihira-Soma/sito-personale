@@ -5,17 +5,17 @@ import Carosello from '../../components/Carosello.vue'
 const anime_manga = [
   {
     nome: 'Food Wars',
-    descrizione: `Quando qualcuno mi chiede: "Qual è il tuo anime preferito?" Io rispondo sempre Food Wars, non è l'anime più bello, nemmeno quello animato meglio e alcune saghe non sono proprio il massimo, però se io cucino per qualcuno e resto in ansia finchè non mi dicono che quello che ho preparato è buono, allora ci rimugino per ore ed ore e non perché voglio sentirmi dire che è buono, ma io voglio vedere gente felice mentre mangia e questo anime spiega proprio quello.`,
+    descrizione: `Quando qualcuno mi chiede qual è il mio anime preferito, rispondo sempre Food Wars. Non è l'anime più bello, né quello animato meglio, e alcune saghe non sono il massimo. Però, quando cucino per qualcuno, resto in ansia finché non mi dice che quello che ho preparato è buono, e ci rimugino per ore. Non è perché voglio sentirmi dire che è buono: voglio vedere la gente felice mentre mangia, e questo anime racconta proprio questo.`,
     immagini: [
-      { src: '/immagini/anime_manga/food_wars1.jpg', alt: 'food_wars' },
-      { src: '/immagini/anime_manga/food_wars2.jpg', alt: 'Souma' },
+      { src: '/immagini/anime_manga/food_wars1.jpg', alt: 'Copertina di Food Wars' },
+      { src: '/immagini/anime_manga/food_wars2.jpg', alt: 'Soma Yukihira' },
     ],
   },
   {
     nome: 'Chobits',
-    descrizione: `Ho visto l'anime e mi era piaciuto, poi ho visto che il manga aveva un edizione premium bellissima e l'ho presa, il manga è definitivamente meglio, i disegni sono stupendi e non ci sono alcune scene aggiunte nell'anime che avevano poco luogo. È l'unico manga romantico che ho e che consiglio, perché credo che la storia sia abbastanza attuale specialmente se pensiamo alla situazione in Giappone.`,
+    descrizione: `Ho visto l'anime e mi era piaciuto, poi ho scoperto che il manga aveva un'edizione premium bellissima e l'ho presa. Il manga è decisamente migliore: i disegni sono stupendi e non ha alcune scene aggiunte nell'anime che c'entravano poco. È l'unico manga romantico che ho e lo consiglio, perché credo che la storia sia molto attuale, soprattutto se pensiamo alla situazione in Giappone.`,
     immagini: [
-      { src: '/immagini/anime_manga/chobits1.jpg', alt: 'Chi' },
+      { src: '/immagini/anime_manga/chobits1.jpg', alt: 'Copertina di Chobits' },
       { src: '/immagini/anime_manga/chobits2.jpg', alt: 'Chi' },
     ],
   },
@@ -25,8 +25,8 @@ const anime_manga = [
 <template>
   <PaginaHobby titolo="Cultura giapponese">
     <!-- MODIFICA QUI: scrivi liberamente, questa pagina è tutta tua -->
-    <p>Ho iniziato a guardare anime in seconda media, anche se prima guardavo comunque Doraemon e Pokèmon quindi alla fine ho guardato anime per tutta la mia vita, ma se dovessi decidere quando ho iniziato sul serio direi quel periodo lì, 
-      il mio interesse per il Giappone è iniziato con gli anime e spero di poterci andare il più presto possibile.</p>
+    <p>Ho iniziato a guardare anime in seconda media. In realtà già prima guardavo Doraemon e Pokémon, quindi alla fine li ho guardati per tutta la vita, ma se dovessi dire quando ho iniziato sul serio, direi in quel periodo.
+      Il mio interesse per il Giappone è nato con gli anime e spero di poterci andare il prima possibile.</p>
     <article
       v-for="(g, i) in anime_manga"
       :key="i"
@@ -84,4 +84,5 @@ const anime_manga = [
   .anime_manga.invertito .testo {
     order: 0;
   }
-}</style>
+}
+</style>

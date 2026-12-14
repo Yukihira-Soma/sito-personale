@@ -9,19 +9,19 @@ const competenze = ['C#', 'Python', 'SQL', 'JavaScript', 'Vue 3', 'HTML/CSS', 'G
 const contatti = [
   { testo: 'alessandro.youssef77@gmail.com', link: 'mailto:alessandro.youssef77@gmail.com' },
   { testo: 'GitHub', link: 'https://github.com/Yukihira-Soma' },
-  { testo: 'Linkedin', link: 'https://www.linkedin.com/in/alessandro-starokon-1413b8362/'},
+  { testo: 'LinkedIn', link: 'https://www.linkedin.com/in/alessandro-starokon-1413b8362/'},
 ]
 </script>
 
 <template>
   <section class="pagina">
-    <h1>About me</h1>
+    <h1>About Me</h1>
 
     <h2>Chi sono</h2>
     <!-- MODIFICA QUI: i tuoi paragrafi -->
-    <p>Ciao, sono Alessandro ho 20anni e vivo in Italia, mi piacciono i videogiochi, anime e manga, cucinare e ascoltare musica.</p>
-    <p>Da piccolo sono sempre stato indeciso tra il diventare un cuoco o un programmatore, entrambe le cose mi affascinano per diversi motivi, per questo provo sempre a dedicare un po' di tempo ad entrambe.</p>
-    <p>Ho anche una gran voglia di viaggiare e scoprire il mondo, la mia prossima tappa dovrà essere di sicuro il Giappone è sempre stato un mio sogno e spero di riuscirci presto.</p>
+    <p>Ciao, sono Alessandro, ho 20 anni e vivo in Italia. Mi piacciono i videogiochi, gli anime e i manga, cucinare e ascoltare musica.</p>
+    <p>Da piccolo sono sempre stato indeciso tra diventare cuoco e diventare programmatore: entrambe le cose mi affascinano per motivi diversi, per questo provo sempre a dedicare un po' di tempo a tutte e due.</p>
+    <p>Ho anche una gran voglia di viaggiare e scoprire il mondo. La mia prossima tappa sarà di sicuro il Giappone: è sempre stato il mio sogno e spero di riuscirci presto.</p>
 
     <h2>Competenze</h2>
     <ul class="etichette">

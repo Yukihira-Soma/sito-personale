@@ -6,31 +6,27 @@ import Carosello from '../../components/Carosello.vue'
 // Le immagini vanno in public/immagini/videogiochi/ e si scrivono partendo da /immagini/...
 const giochi = [
   {
-    nome: 'Nier_Automata',
-    descrizione: `È stato il primo gioco che scaricai appena finito di montare il PC, amo tutto di questo gioco, i personaggi, 
-    l'ost, il combattimento e l'ambientazione. Ho provato a platinarlo e mi mancherebbe solo il boss segreto, ma richiede così tanta preparazione ed è così fastidioso che preferisco fare altro.
-    La storia è bella e alcuni momenti sono molto toccanti.`,
+    nome: 'NieR: Automata',
+    descrizione: `È stato il primo gioco che ho scaricato appena finito di montare il PC. Amo tutto di questo gioco: i personaggi, l'OST, il combattimento e l'ambientazione. Ho provato a platinarlo e mi manca solo il boss segreto, ma richiede così tanta preparazione ed è così fastidioso che preferisco fare altro. La storia è bella e alcuni momenti sono molto toccanti.`,
     immagini: [
-      { src: '/immagini/videogiochi/nier_automata_screen1.jpg', alt: '2b_di_spalle' },
-      { src: '/immagini/videogiochi/nier_automata_screen2.jpg', alt: '2b_9s' },
+      { src: '/immagini/videogiochi/nier_automata_screen1.jpg', alt: '2B di spalle' },
+      { src: '/immagini/videogiochi/nier_automata_screen2.jpg', alt: '2B e 9S' },
     ],
   },
   {
     nome: 'Kingdom Hearts',
-    descrizione: `Questo gioco è meraviglioso, l'ho sempre voluto giocare da piccolo e quando invece l'ho giocato non ne sono rimasto affatto deluso, la storia è estremamente complicata per nessun motivo per questo è meglio giocarci 
-    pensando ad essa in modo superficiale (ovviamente se non vuoi effettivamente sapere cosa sta succedendo), pensandoci bene questo gioco e Nier Automata sono molto simili nello stile di gioco, però sono due esperienze completamente diverse.`,
+    descrizione: `Questo gioco è meraviglioso. Ci ho sempre voluto giocare fin da piccolo e, quando finalmente l'ho fatto, non sono rimasto affatto deluso. La storia è complicatissima senza un vero motivo, per questo è meglio seguirla in modo superficiale (a meno che tu non voglia davvero capire cosa sta succedendo). Pensandoci bene, questo gioco e NieR: Automata sono molto simili nello stile di gioco, però sono due esperienze completamente diverse.`,
     immagini: [
-      { src: '/immagini/videogiochi/kingdom_hearts1.jpg', alt: 'Sora_piange' },
-      { src: '/immagini/videogiochi/kingdom_hearts2.jpg', alt: 'Sora_Winnie_Pooh' },
+      { src: '/immagini/videogiochi/kingdom_hearts1.jpg', alt: 'Sora che piange' },
+      { src: '/immagini/videogiochi/kingdom_hearts2.jpg', alt: 'Sora con Winnie the Pooh' },
     ],
   },
   {
-    nome: 'League Of Legends',
-    descrizione: `È il gioco a cui gioco di più in assoluto, ho iniziato nel 2018 giusto perché vedevo molte pubblicità su 
-    YouTube e da allora ci avrò giocato quasi ogni giorno apparte per certi periodi, se dovessi dare la colpa a qualcosa per aver peggiorato i miei voti a scuola, darei la colpa a questo gioco.`,
+    nome: 'League of Legends',
+    descrizione: `È il gioco a cui gioco di più in assoluto. Ho iniziato nel 2018 solo perché vedevo molte pubblicità su YouTube e da allora ci avrò giocato quasi ogni giorno, a parte alcuni periodi. Se dovessi dare la colpa a qualcosa per i miei voti peggiorati a scuola, la darei a questo gioco.`,
     immagini: [
-      { src: '/immagini/videogiochi/league_of_legends.jpg', alt: 'Descrizione della prima immagine' },
-      { src: '/immagini/videogiochi/Kata_Penta.jpg', alt: 'Descrizione della seconda immagine' },
+      { src: '/immagini/videogiochi/league_of_legends.jpg', alt: 'Schermata di League of Legends' },
+      { src: '/immagini/videogiochi/Kata_Penta.jpg', alt: 'Pentakill con Katarina' },
     ],
   },
 ]
@@ -39,13 +35,12 @@ const giochi = [
 <template>
   <PaginaHobby titolo="Videogiochi">
     <!-- MODIFICA QUI: scrivi liberamente, questa pagina è tutta tua -->
-    <p>Ho iniziato a giocare ai videogiochi fin da piccolo, non ricordo precisamente l'età, 
-      ma ho ricordi precisi di come andavo dal mio vicino nerd e giocavamo insieme a giochi retrò.
-    Credo che la mia passione sia nata lì, in un garage con vari Lego e console vecchie. 
-    A 9 anni i miei genitori mi regalarono un Nintendo 3ds (che ho ancora) e non smisi più di giocare.</p>
+    <p>Ho iniziato a giocare ai videogiochi fin da piccolo. Non ricordo l'età esatta, ma ricordo bene quando andavo dal mio vicino nerd e giocavamo insieme a giochi retrò.
+      Credo che la mia passione sia nata lì, in un garage pieno di Lego e console vecchie.
+      A 9 anni i miei genitori mi regalarono un Nintendo 3DS (che ho ancora) e da allora non ho più smesso di giocare.</p>
 
     <!-- Un blocco per ogni gioco: carosello da una parte, testo dall'altra.
-    I giochi in posizione dispari (i % 2 === 1) hanno il testo a sinistra: effetto zig-zag -->
+    I giochi in posizione pari (i % 2 === 0, cioè il 1°, il 3°...) hanno il testo a sinistra: effetto zig-zag -->
     <article
       v-for="(g, i) in giochi"
       :key="i"

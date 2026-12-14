@@ -5,12 +5,11 @@ import { RouterLink } from 'vue-router'
 <template>
   <section class="hero">
     <p class="sopratitolo">Ciao, sono</p>
-    <h1>Alessandro Starokon</h1>
+    <h1>Alessandro</h1>
     <!--<p class="sottotitolo">Junior Software Developer</p>-->
 
-    <!-- MODIFICA QUI: la tua introduzione -->
     <p class="intro">
-      Diplomato in Informatica e Telecomunicazioni, fan di videogiochi e anime, questo è il mio sito web.
+      Diplomato in Informatica e Telecomunicazion. Fan di videogiochi e anime: questo è il mio sito web.
     </p>
 
     <div class="pulsanti">
