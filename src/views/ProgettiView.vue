@@ -7,20 +7,19 @@ const progetti = [
     descrizione: 'Questo sito: più pagine, menù a bolle, caroselli di immagini, pubblicato su Azure Static Web Apps.',
     tecnologie: ['Vue 3', 'Vue Router', 'Vite', 'Azure'],
     link: 'https://github.com/Yukihira-Soma/sito-personale',
-  },/*
+  },
   {
-    nome: 'Nome del progetto',
-    descrizione: 'Scrivi qui cosa fa il progetto e cosa hai imparato facendolo.',
-    tecnologie: ['C#'],
-    link: '',
-  },*/
+    nome: 'Bot raccolta dati Pump.fun',
+    descrizione: `Creato questo bot con l' ausilio di Claude Code per divertimento personale, per effettuare trading sulla piattaforma Pump.fun, alla fine il bot non è stato usato per quello, ma solo per la raccolta di dati, con un conto falso che effettuava degli acquisti e calcolava la probabilità di guadagno.`,
+    tecnologie: ['Python'],
+    link: 'https://github.com/Yukihira-Soma/bot-PumpFun',
+  },
 ]
 </script>
 
 <template>
   <section class="pagina">
     <h1>Progetti</h1>
-    <!-- MODIFICA QUI: una frase di introduzione -->
     <p>Alcune delle cose che ho programmato.</p>
 
     <article v-for="p in progetti" :key="p.nome" class="progetto">
